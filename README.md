@@ -10,7 +10,7 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![FARS](https://img.shields.io/badge/Data-NHTSA%20FARS-003366?style=for-the-badge)](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars)
 
-[Repository](https://github.com/cosmic-hash/mining-crash-patterns) · [FARS Data](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars) · [Run the App](#-crash-hotspot-explorer)
+[Repository](https://github.com/cosmic-hash/Mining-Crash-Patterns) · [FARS Data](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars) · [Run the App](#-crash-hotspot-explorer)
 
 </div>
 
@@ -124,7 +124,7 @@ data-preprocessing-and-analysis/
 ### 1 · Clone and set up Python
 
 ```bash
-git clone https://github.com/cosmic-hash/mining-crash-patterns.git
+git clone https://github.com/cosmic-hash/Mining-Crash-Patterns.git
 cd data-preprocessing-and-analysis
 pip install pandas numpy matplotlib seaborn scikit-learn plotly jupyter
 ```
